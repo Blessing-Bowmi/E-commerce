@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fruits Store</title>
+    <link rel="stylesheet" href="fruit.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">DailyDay</div>
+
+        <div class="nav-links">
+            <a href="#Home"> Home</a>
+            <a href="#categories">Categories</a>
+            <a href="#login">Login</a>
+            <a href="contact.html">contact</a>
+        </div>
+
+        <div class="nav-icons">
+            <input type="text" placeholder="Search products..." id="searchBox">
+
+            <div class="icon" onclick="addLike()">
+                <i class="fa-regular fa-heart"></i>
+                <span class="count" id="likeCount">0</span>
+            </div>
+
+            <div class="icon" onclick="addToCart()">
+                <i class='fas fa-shopping-cart'></i>
+                <span class="count" id="cartCount">0</span>
+            </div>
+        </div>
+    </nav>
+<hr color="black">
+<header>
+    <h1>🍎 Farm-Fresh Fruit</h1>
+    <marquee behavior="scroll" direction="left">
+    🍎 Apple 🍌 Banana 🍇 Grapes 🍊 Orange 🍉 Watermelon 🍓 Strawberry 🥭 Mango 🍍 Pineapple
+</marquee>
+    <!-- <div class="icons">
+        <span>🛒 Cart: <span id="cartCount">0</span></span>
+        <span>❤️ Wishlist: <span id="wishCount">0</span></span>
+    </div> -->
+</header>
+
+<section class="fruits-container">
+
+    <div class="fruit-box">
+        <img src="images/apple.jpg" alt="Apple">
+        <h3>Apple</h3>
+        <p>₹250 / kg</p>
+        <button onclick="addToCart('Apple')">Add to Cart</button>
+        <button class="wish" onclick="addLike('Apple')">Wishlist</button>
+    </div>
+
+    <div class="fruit-box">
+        <img src="images/orange.jpg" alt="Orange">
+        <h3>Orange</h3>
+        <p>₹140 / Kg</p>
+        <button onclick="addToCart('Orange')">Add to Cart</button>
+        <button class="wish" onclick="addLike('Orange')">Wishlist</button>
+    </div>
+
+    <div class="fruit-box">
+        <img src="images/dragon.jpg" alt="Dragon">
+        <h3>Dragon</h3>
+        <p>₹135 / kg</p>
+        <button onclick="addToCart('Dragon')">Add to Cart</button>
+        <button class="wish" onclick="addLike('Dragon')">Wishlist</button>
+    </div>
+
+    <div class="fruit-box">
+        <img src="images/mango.jpg" alt="Mango">
+        <h3>Mango</h3>
+        <p>₹220 / kg</p>
+        <button onclick="addToCart('Mango')">Add to Cart</button>
+        <button class="wish" onclick="addLike('Mango')">Wishlist</button>
+    </div>
+    
+
+    <div class="fruit-box">
+        <img src="images/Watermelon.jpg" alt="Watermelon">
+        <h3>Watermelon</h3>
+        <p>₹75 / kg</p>
+        <button onclick="addToCart('Watermelon')">Add to Cart</button>
+        <button class="wish" onclick="addLike('Watermelon')">Wishlist</button>
+    </div>
+
+    <div class="fruit-box">
+        <img src="images/cherry.jpg" alt="Cherry">
+        <h3>Cherry</h3>
+        <p>₹250 / kg</p>
+        <button onclick="addToCart('Cherry')">Add to Cart</button>
+        <button class="wish" onclick="addLike('Cherry')">Wishlist</button>
+    </div>
+
+    <div class="fruit-box">
+        <img src="images/guava.jpg" alt="Guava">
+        <h3>Guava</h3>
+        <p>₹70 / kg</p>
+        <button onclick="addToCart('Guava')">Add to Cart</button>
+        <button class="wish" onclick="addLike('Guava')">Wishlist</button>
+    </div>
+
+    <div class="fruit-box">
+        <img src="images/pear.jpg" alt="Pear">
+        <h3>Pear</h3>
+        <p>₹150 / kg</p>
+        <button onclick="addToCart('Pear')">Add to Cart</button>
+        <button class="wish" onclick="addLike('Pear')">Wishlist</button>
+    </div>
+
+    <div class="fruit-box">
+        <img src="images/kiwi.jpg" alt="Kiwi">
+        <h3>Kiwi</h3>
+        <p>₹600 / kg</p>
+        <button onclick="addToCart('Kiwi')">Add to Cart</button>
+        <button class="wish" onclick="addLike('Kiwi')">Wishlist</button>
+    </div>
+
+    <div class="fruit-box">
+        <img src="images/jack fruit.jpg" alt="Jack Fruit">
+        <h3>Jack Fruit</h3>
+        <p>₹150 / kg</p>
+        <button onclick="addToCart('Jack Fruit')">Add to Cart</button>
+        <button class="wish" onclick="addLike('JAck Fruit')">Wishlist</button>
+    </div>
+
+    <div class="fruit-box">
+        <img src="images/strawbery.jpg" alt="Strawbery">
+        <h3>Strawbery</h3>
+        <p>₹450 / kg</p>
+        <button onclick="addToCart('Strawbery')">Add to Cart</button>
+        <button class="wish" onclick="addLike('Strawbery')">Wishlist</button>
+    </div>
+
+    <div class="fruit-box">
+        <img src="images/banana.png" alt="Banana">
+        <h3>Banana</h3>
+        <p>₹130 / Dozen</p>
+        <button onclick="addToCart('Banana')">Add to Cart</button>
+        <button class="wish" onclick="addLike('Banana')">Wishlist</button>
+    </div>
+
+    <div class="fruit-box">
+        <img src="images/grapes.png" alt="Grapes">
+        <h3>Grapes</h3>
+        <p>₹220 / kg</p>
+        <button onclick="addToCart('Grapes')">Add to Cart</button>
+        <button class="wish" onclick="addLike('Grapes')">Wishlist</button>
+    </div>
+
+    <div class="fruit-box">
+        <img src="images/papaya.jpg" alt="papaya">
+        <h3>papaya</h3>
+        <p>₹100 / kg</p>
+        <button onclick="addToCart('papaya')">Add to Cart</button>
+        <button class="wish" onclick="addLike('papaya')">Wishlist</button>
+    </div>
+
+    <div class="fruit-box">
+        <img src="images/pineapple.jpg" alt="Pineapple">
+        <h3>Pineapple</h3>
+        <p>₹120 / kg</p>
+        <button onclick="addToCart('Pineapple')">Add to Cart</button>
+        <button class="wish" onclick="addLike('Pineapple')">Wishlist</button>
+    </div>
+
+    <div class="fruit-box">
+        <img src="images/muskmelon.jpg" alt="muskmelon">
+        <h3>Muskmelon</h3>
+        <p>₹50 / kg</p>
+        <button onclick="addToCart('Muskmelon')">Add to Cart</button>
+        <button class="wish" onclick="addLike('Muskmelon')">Wishlist</button>
+    </div>
+
+    <div class="fruit-box">
+        <img src="images/plum.jpg" alt="plum">
+        <h3>Plum</h3>
+        <p>₹250 / kg</p>
+        <button onclick="addToCart('Plum')">Add to Cart</button>
+        <button class="wish" onclick="addLike('Plum')">Wishlist</button>
+    </div>
+
+    <div class="fruit-box">
+        <img src="images/pomegranate.jpg" alt="pomegranate">
+        <h3>pomegranate</h3>
+        <p>₹280 / kg</p>
+        <button onclick="addToCart('pomegranate')">Add to Cart</button>
+        <button class="wish" onclick="addLike('pomegranate')">Wishlist</button>
+    </div>
+
+    <div class="fruit-box">
+        <img src="images/Blueberry.jpg" alt="Blueberry">
+        <h3>Blueberry</h3>
+        <p>₹680 / kg</p>
+        <button onclick="addToCart('Blueberry')">Add to Cart</button>
+        <button class="wish" onclick="addLike('Blueberry')">Wishlist</button>
+    </div>
+
+    <div class="fruit-box">
+        <img src="images/raspberry.jpg" alt="Raspberry">
+        <h3>Raspberry</h3>
+        <p>₹690 / kg</p>
+        <button onclick="addToCart('Raspberry')">Add to Cart</button>
+        <button class="wish" onclick="addLike('Raspberry')">Wishlist</button>
+    </div>
+
+    <div class="fruit-box">
+        <img src="images/blackberry.jpg" alt="blackberry">
+        <h3>Blackberry</h3>
+        <p>₹900 / kg</p>
+        <button onclick="addToCart('pomegranate')">Add to Cart</button>
+        <button class="wish" onclick="addLike('pomegranate')">Wishlist</button>
+    </div>
+
+    <div class="fruit-box">
+        <img src="images/durian.jpg" alt="durian">
+        <h3>Durian</h3>
+        <p>₹800 / kg</p>
+        <button onclick="addToCart('Durian')">Add to Cart</button>
+        <button class="wish" onclick="addLike('Durian')">Wishlist</button>
+    </div>
+
+
+    <div class="fruit-box">
+        <img src="images/apricot.jpg" alt="Apricot">
+        <h3>Apricot</h3>
+        <p>₹1350 / kg</p>
+        <button onclick="addToCart('Apricot')">Add to Cart</button>
+        <button class="wish" onclick="addLike('Apricot')">Wishlist</button>
+    </div>
+
+    <div class="fruit-box">
+        <img src="images/fig.jpg" alt="Fig">
+        <h3>Fig</h3>
+        <p>₹300 / kg</p>
+        <button onclick="addToCart('pomegranate')">Add to Cart</button>
+        <button class="wish" onclick="addLike('pomegranate')">Wishlist</button>
+    </div>
+
+</section>
+
+<script src="fruits.js"></script>
+</body>
+</html>
